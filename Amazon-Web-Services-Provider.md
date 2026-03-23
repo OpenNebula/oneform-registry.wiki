@@ -25,27 +25,27 @@ There are three methods to create an AWS Provider:
 
 The procedure below describes how to create an AWS Provider in your OpenNebula database and make it available for future provisioning operations in the Sunstone UI.
 
-Step 1. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
+**Step 1**. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/2674a122-c7de-4b0e-a6cb-d4c5cebf9594" />
 
-Step 2. Click **Create**:
+**Step 2**. Click **Create**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/f1606ff3-f984-40aa-a57a-b7a6f340cf82" />
 
-Step 3. Select the AWS OneForm driver and click **Next**:
+**Step 3**. Select the AWS OneForm driver and click **Next**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/df2ea933-ee2d-4529-9ba4-0a9627290491" />
 
-Step 4. In the **General** page a name for the Provider, and then click **Next**:
+**Step 4**. In the **General** page a name for the Provider, and then click **Next**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/90e76778-b6b2-4526-8819-f89937924527" />
 
-Step 5. In the **Connection Values** page enter the **Access Key** and **Secret Key**, then click **Finish**:
+**Step 5**. In the **Connection Values** page enter the **Access Key** and **Secret Key**, then click **Finish**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/12085af0-281d-45cd-809d-c4c9012e19f9" />
 
-Step 6. Finally, in the **Providers** page your AWS Provider will now be visible:
+**Step 6**. Finally, in the **Providers** page your AWS Provider will now be visible:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/f1171b03-66a7-40c0-8c4b-7521f6b85bf3" />
 
