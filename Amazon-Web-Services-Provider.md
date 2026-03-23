@@ -45,7 +45,7 @@ Step 5. In the **Connection Values** page enter the **Access Key** and **Secret 
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/12085af0-281d-45cd-809d-c4c9012e19f9" />
 
-Step 6. Finally, in the Providers page your AWS Provider will now be visible:
+Step 6. Finally, in the **Providers** page your AWS Provider will now be visible:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/f1171b03-66a7-40c0-8c4b-7521f6b85bf3" />
 
