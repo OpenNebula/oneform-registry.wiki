@@ -24,27 +24,27 @@ There are three methods to create a Scaleway Provider:
 
 The procedure below describes how to create a Scaleway Provider in your OpenNebula database and make it available for future provisioning operations in the Sunstone UI.
 
-Step 1. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
+**Step 1**. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/2674a122-c7de-4b0e-a6cb-d4c5cebf9594" />
 
-Step 2. Click **Create**:
+**Step 2**. Click **Create**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/f1606ff3-f984-40aa-a57a-b7a6f340cf82" />
 
-Step 3. Select the Scaleway OneForm driver and click **Next**:
+**Step 3**. Select the Scaleway OneForm driver and click **Next**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/44b772ef-4a5e-44da-82e2-54f14b7c2d0e" />
 
-Step 4. In the **General** page a name for the Provider, and then click **Next**:
+**Step 4**. In the **General** page a name for the Provider, and then click **Next**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/90e76778-b6b2-4526-8819-f89937924527" />
 
-Step 5. In the **Connection Values** page, enter the **Access Key**, **Secret Key** and **Project ID** and click **Finish**:
+**Step 5**. In the **Connection Values** page, enter the **Access Key**, **Secret Key** and **Project ID** and click **Finish**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/71b2b4e1-4ebe-4e0a-ad03-fe8d80fb3e70" />
 
-Step 6. Finally, in the **Providers** page your Scaleway Provider will now be visible:
+**Step 6**. Finally, in the **Providers** page your Scaleway Provider will now be visible:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/c06705e7-3360-4c35-96d8-ec67b136c92b" />
 
