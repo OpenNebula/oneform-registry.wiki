@@ -7,7 +7,7 @@ An AWS Provider contains the credentials to interact with AWS and also defines t
 * North Virginia (US) (`us-east-1`)
 * North California (US) (`us-west-1`)
 
-It is possible to add zones by modifying the driver configuration. Learn more about how to modify or expand a driver behavior in [Adding New Zones]({{% relref "product/integration_references/cloud_provider_driver_development/customizing_driver.md#adding-new-zones" %}}).
+It is possible to add zones by modifying the driver configuration. Learn more about how to modify or expand a driver behavior in [Adding New Zones](https://docs.opennebula.io/devel/product/integration_references/cloud_provider_driver_development/customizing_driver#adding-new-zones).
 
 To define an AWS Provider, specify the following information:
 
