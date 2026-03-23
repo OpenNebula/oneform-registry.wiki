@@ -25,27 +25,27 @@ There are three methods to create an Equinix Provider:
 
 The procedure below describes how to create an Equinix Provider in your OpenNebula database and make it available for future provisioning operations in the Sunstone UI.
 
-Step 1. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
+**Step 1**. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/2674a122-c7de-4b0e-a6cb-d4c5cebf9594" />
 
-Step 2. Click **Create**:
+**Step 2**. Click **Create**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/f1606ff3-f984-40aa-a57a-b7a6f340cf82" />
 
-Step 3. Select the Equinix OneForm driver and click **Next**:
+**Step 3**. Select the Equinix OneForm driver and click **Next**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/28fdbbae-6811-4ef0-ae1e-0ac5ba4ef84d" />
 
-Step 4. In the **General** page a name for the Provider, and then click **Next**:
+**Step 4**. In the **General** page a name for the Provider, and then click **Next**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/90e76778-b6b2-4526-8819-f89937924527" />
 
-Step 5. In the **Connection Values** page enter the **Auth Token** and **Project ID**, then click **Finish**:
+**Step 5**. In the **Connection Values** page enter the **Auth Token** and **Project ID**, then click **Finish**:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/39c8a81f-3360-40aa-8f59-fb68f999d952" />
 
-Step 6. Finally, in the Providers page your Equinix Provider will now be visible:
+**Step 6**. Finally, in the Providers page your Equinix Provider will now be visible:
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/2c859bfb-ef16-48aa-818e-d8d8484fb9bb" />
 
