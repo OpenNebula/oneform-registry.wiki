@@ -48,7 +48,7 @@ The procedure below describes how to create a Scaleway Provider in your OpenNebu
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/c06705e7-3360-4c35-96d8-ec67b136c92b" />
 
-Now that you have created your Scaleway Provider, refer to the next guide to [Provision a Scaleway Edge Cluster](https://docs.opennebula.io/devel/product/cloud_cluster_provisioning/cloud_cluster_provisions/scaleway_cluster/).
+Now that you have created your Scaleway Provider, refer to the next guide to [Provision a Scaleway Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Scaleway-Cluster).
 
 ## Creating a Scaleway Provider using the OneForm CLI
 
@@ -114,7 +114,7 @@ IDS:                : --
 ```
 
 
-Now that you have created your Scaleway Provider, refer to the next guide to [Provision a Scaleway Edge Cluster](https://docs.opennebula.io/devel/product/cloud_cluster_provisioning/cloud_cluster_provisions/scaleway_cluster/).
+Now that you have created your Scaleway Provider, refer to the next guide to [Provision a Scaleway Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Scaleway-Cluster).
 
 ## Creating a Scaleway Provider with the OneForm API
 
@@ -141,4 +141,4 @@ curl -X POST "https://oneform.example.server/api/v1/providers" \
 
 For further details about the API, refer to the [OneForm API Reference](https://docs.opennebula.io/devel/product/integration_references/system_interfaces/oneform_api/).
 
-Now that you have created your Scaleway Provider, refer to the next guide to [Provision an Scaleway Edge Cluster](https://docs.opennebula.io/devel/product/cloud_cluster_provisioning/cloud_cluster_provisions/scaleway_cluster/).
+Now that you have created your Scaleway Provider, refer to the next guide to [Provision an Scaleway Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Scaleway-Cluster).
