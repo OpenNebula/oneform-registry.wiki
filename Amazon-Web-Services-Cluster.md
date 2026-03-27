@@ -17,7 +17,7 @@ The network model is implemented in the following way:
 * **Public Networking**: Relies on Elastic IPs from AWS and the IPAM driver from OpenNebula. When you create a Virtual Network in OpenNebula, the Elastic IPs are requested from AWS. IP forwarding rules are applied within the Host such that the VM communicates over the public IP assigned by AWS. There are limits to the number of Elastic IPs that can be requested. Refer to [Elastic IP address quota](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html#using-instance-addressing-limit) for more information.
 * **Private Networking**: Uses BGP-EVPN and VXLAN.
 
-<img align="center" width="80%" alt="aws_deployment" src="https://github.com/user-attachments/assets/4408095d-62c4-49da-970d-97f37f2ae4e3" />
+![aws_deployment](https://github.com/user-attachments/assets/112b4251-c445-4356-a94c-06c269b75833)
 
 ## OpenNebula Resources
 
