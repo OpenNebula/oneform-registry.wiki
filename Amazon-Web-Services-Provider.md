@@ -49,7 +49,7 @@ The procedure below describes how to create an AWS Provider in your OpenNebula d
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/f1171b03-66a7-40c0-8c4b-7521f6b85bf3" />
 
-Now that you have created your AWS Provider, refer to the next guide to [Provision an AWS Edge Cluster](https://docs.opennebula.io/devel/product/cloud_cluster_provisioning/cloud_cluster_provisions/aws_cluster/).
+Now that you have created your AWS Provider, refer to the next guide to [Provision an AWS Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Amazon-Web-Services-Cluster).
 
 ## Creating an AWS Provider using the OneForm CLI
 
@@ -103,7 +103,7 @@ ASSOCIATED PROVISIONS
 IDS:                : --
 ```
 
-Now that you have created your AWS Provider, refer to the next guide to [Provision an AWS Edge Cluster](https://docs.opennebula.io/devel/product/cloud_cluster_provisioning/cloud_cluster_provisions/aws_cluster/).
+Now that you have created your AWS Provider, refer to the next guide to [Provision an AWS Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Amazon-Web-Services-Cluster).
 
 ## Creating an AWS Provider with the OneForm API
 
@@ -127,4 +127,4 @@ curl -X POST "https://oneform.example.server/api/v1/providers" \
 
 For further details about the API, refer to the [OneForm API Reference](https://docs.opennebula.io/devel/product/integration_references/system_interfaces/oneform_api/).
 
-Now that you have created your AWS Provider, refer to the next guide to [Provision an AWS Edge Cluster](https://docs.opennebula.io/devel/product/cloud_cluster_provisioning/cloud_cluster_provisions/aws_cluster/).
+Now that you have created your AWS Provider, refer to the next guide to [Provision an AWS Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Amazon-Web-Services-Cluster).
