@@ -25,3 +25,11 @@ oneform sync
 
 After synchronization, OneForm will automatically detect the new providers and add them to the available driver catalog. You can check that running the oneform list command.
 
+## Developing or Customizing Drivers
+
+If a driver doesn't already exist in this repository for your preferred cloud or bare-metal service provider, you can develop your own drivers or customize existing ones to fit your needs. 
+
+Please consult the documentation on the OpenNebula website for:
+
+* [Developing drivers](https://docs.opennebula.io/devel/product/integration_references/cloud_provider_driver_development/creating_driver/)
+* [Customizing drivers](https://docs.opennebula.io/devel/product/integration_references/cloud_provider_driver_development/customizing_driver/)
