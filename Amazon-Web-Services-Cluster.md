@@ -33,55 +33,61 @@ The following resources, which are associated with each Edge Cluster, are create
 
 ### Prerequisites
 
-To create a Provision in AWS, you must have an [AWS Provider]({{% relref "/product/cluster_provisioning/cluster_providers/aws_provider/" %}}) already created.
+To create a Provision in AWS, you must have an [AWS Provider](https://github.com/OpenNebula/oneform-registry/wiki/Amazon-Web-Services-Provider) already created.
 
 ### Procedure
 
-The following process demonstrates how to create an AWS Provision in your OpenNebula installation. Please select the tab for your preferred interface:
+The following processes demonstrate how to create an AWS Provision in your OpenNebula installation. You can provision an AWS Cluster in three different ways:
 
-#### Sunstone
+* [With the Sunstone UI](#provisioning-an-aws-cluster-in-sunstone)
+* [With the CLI](#provisioning-an-aws-cluster-with-the-cli)
+* [With the API](#provisioning-an-aws-cluster-with-the-oneform-api)
+
+#### Provisioning an AWS Cluster in Sunstone
 
 **Step 1.** Navigate to **Infrastructure -> Clusters** in the Sunstone sidebar:
 
-<img width="1839" height="816" alt="image" src="https://github.com/user-attachments/assets/0f74be6d-0ac3-4b11-b272-cf04c1259435" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/0f74be6d-0ac3-4b11-b272-cf04c1259435" />
 
 **Step 2.** Click **Create** and select the **Install a new Cloud Cluster**:
 
-<img width="1839" height="816" alt="image" src="https://github.com/user-attachments/assets/dbd2c892-a534-467c-8242-33d717ba7408" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/dbd2c892-a534-467c-8242-33d717ba7408" />
 
-<img width="1839" height="816" alt="image" src="https://github.com/user-attachments/assets/9f74fa57-ae7c-4a29-805d-4e7be11e3209" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/9f74fa57-ae7c-4a29-805d-4e7be11e3209" />
 
 **Step 3.** Select your preferred AWS Provider and click **Next**:
 
-<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/3ba8344b-bbb6-4afb-80e6-20f3a61a6f5d" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/3ba8344b-bbb6-4afb-80e6-20f3a61a6f5d" />
 
 
 **Step 4.** Enter a name for the Cluster in the **General** page and click **Next**:
 
-<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/b116e483-a790-47e6-b803-4c3fa91c1347" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/b116e483-a790-47e6-b803-4c3fa91c1347" />
 
 **Step 5.** Select the type of deployment and click **Next**:
 
-<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/17204ff6-2859-4324-978e-c187b3faecc1" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/17204ff6-2859-4324-978e-c187b3faecc1" />
 
 
 **Step 6.** Fill the **User Inputs** section to configure the Cluster and click **Next**:
 
-<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/26dbb740-ae82-4de3-ace1-b479efd68dd2" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/26dbb740-ae82-4de3-ace1-b479efd68dd2" />
 
 **Step 7.** Optionally you can add tags to help identify your Cluster in OpenNebula and AWS. Click **Finish** to start the Cluster deployment:
 
-<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/f1629395-b5ad-4ee2-b885-2f5ddddf3c95" />
+<img width="160%" alt="image" src="https://github.com/user-attachments/assets/f1629395-b5ad-4ee2-b885-2f5ddddf3c95" />
 
 **Step 8.** You can observe the logs and the status of the Cluster deployment in the **Cluster Logs** view:
 
-<img width="1850" height="910" alt="image" src="https://github.com/user-attachments/assets/e5462ec2-2191-426a-8e7f-308eb983ddea" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/e5462ec2-2191-426a-8e7f-308eb983ddea" />
 
 **Step 9.** After reaching the RUNNING state, a full cloud Cluster is available, ready to operate:
 
-<img width="1851" height="598" alt="image" src="https://github.com/user-attachments/assets/1802578b-ed3e-45ea-b8e9-0e81066cb1c1" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/1802578b-ed3e-45ea-b8e9-0e81066cb1c1" />
 
-#### CLI
+Now that you have created an AWS Cluster, learn how to [Manage your Provisioned Clusters](https://docs.opennebula.io/devel/product/cluster_provisioning/cluster_operations/provision_operations/).
+
+#### Provisioning an AWS Cluster with the CLI
 
 Create an AWS Provision with the `oneprovision create <name> --provider-id <ID>` command, specifying `aws` as the Provider type and the ID of the associated Provider for this Provision (use `oneprovider list` to find the appropriate ID). This initiates an automated process in which OneForm prompts for all required input parameters then starts the deployment:
 
@@ -168,7 +174,9 @@ ID   TYPE            NAME
 102  image_ds        aws_image_ds
 ```
 
-#### API
+Now that you have created an AWS Cluster, learn how to [Manage your Provisioned Clusters](https://docs.opennebula.io/devel/product/cluster_provisioning/cluster_operations/provision_operations/).
+
+#### Provisioning an AWS Cluster with the OneForm API
 
 ```bash
 curl -X POST "https://oneform.example.server/api/v1/provisions" \
