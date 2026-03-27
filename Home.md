@@ -6,8 +6,7 @@ These Provider Drivers define the logic for interacting with 3rd-party cloud and
 
 To use the drivers to create Providers in OpenNebula follow the instructions in the following guides for your chosen cloud or bare-metal service provider:
 
-* [[AWS|Amazon Web Services Provider]]
-* [[Equinix|Equinix Provider]]
+* [[Amazon Web Services|Amazon Web Services Provider]]
 * [[Scaleway|Scaleway Provider]]
 
 ## Using the Drivers
