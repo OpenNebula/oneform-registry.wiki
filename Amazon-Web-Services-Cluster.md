@@ -51,7 +51,7 @@ The following processes demonstrate how to create an AWS Provision in your OpenN
 
 **Step 2.** Click **Create** and select the **Install a new Cloud Cluster**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/dbd2c892-a534-467c-8242-33d717ba7408" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f457847c-099d-4a31-980a-d3c4815215b3" />
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/9f74fa57-ae7c-4a29-805d-4e7be11e3209" />
 
