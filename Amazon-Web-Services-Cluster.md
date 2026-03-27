@@ -19,3 +19,179 @@ The network model is implemented in the following way:
 
 <img align="center" width="60%" alt="aws_deployment" src="https://github.com/user-attachments/assets/4408095d-62c4-49da-970d-97f37f2ae4e3" />
 
+## OpenNebula Resources
+
+The following resources, which are associated with each Edge Cluster, are created in OpenNebula:
+
+1. **Cluster**: Contains all other resources
+2. **Hosts**: For each AWS instance
+3. **Datastores**: Image and system datastores with SSH transfer manager using first instance as a replica
+4. **Virtual Network**: For public networking
+5. **Virtual Network Template**: For private networking
+
+## Creating an AWS Provision
+
+### Prerequisites
+
+To create a Provision in AWS, you must have an [AWS Provider]({{% relref "/product/cluster_provisioning/cluster_providers/aws_provider/" %}}) already created.
+
+### Procedure
+
+The following process demonstrates how to create an AWS Provision in your OpenNebula installation. Please select the tab for your preferred interface:
+
+#### Sunstone
+
+**Step 1.** Navigate to **Infrastructure -> Clusters** in the Sunstone sidebar:
+
+<img width="1839" height="816" alt="image" src="https://github.com/user-attachments/assets/0f74be6d-0ac3-4b11-b272-cf04c1259435" />
+
+**Step 2.** Click **Create** and select the **Install a new Cloud Cluster**:
+
+<img width="1839" height="816" alt="image" src="https://github.com/user-attachments/assets/dbd2c892-a534-467c-8242-33d717ba7408" />
+
+<img width="1839" height="816" alt="image" src="https://github.com/user-attachments/assets/9f74fa57-ae7c-4a29-805d-4e7be11e3209" />
+
+**Step 3.** Select your preferred AWS Provider and click **Next**:
+
+<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/3ba8344b-bbb6-4afb-80e6-20f3a61a6f5d" />
+
+
+**Step 4.** Enter a name for the Cluster in the **General** page and click **Next**:
+
+<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/b116e483-a790-47e6-b803-4c3fa91c1347" />
+
+**Step 5.** Select the type of deployment and click **Next**:
+
+<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/17204ff6-2859-4324-978e-c187b3faecc1" />
+
+
+**Step 6.** Fill the **User Inputs** section to configure the Cluster and click **Next**:
+
+<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/26dbb740-ae82-4de3-ace1-b479efd68dd2" />
+
+**Step 7.** Optionally you can add tags to help identify your Cluster in OpenNebula and AWS. Click **Finish** to start the Cluster deployment:
+
+<img width="1848" height="760" alt="image" src="https://github.com/user-attachments/assets/f1629395-b5ad-4ee2-b885-2f5ddddf3c95" />
+
+**Step 8.** You can observe the logs and the status of the Cluster deployment in the **Cluster Logs** view:
+
+<img width="1850" height="910" alt="image" src="https://github.com/user-attachments/assets/e5462ec2-2191-426a-8e7f-308eb983ddea" />
+
+**Step 9.** After reaching the RUNNING state, a full cloud Cluster is available, ready to operate:
+
+<img width="1851" height="598" alt="image" src="https://github.com/user-attachments/assets/1802578b-ed3e-45ea-b8e9-0e81066cb1c1" />
+
+#### CLI
+
+Create an AWS Provision with the `oneprovision create <name> --provider-id <ID>` command, specifying `aws` as the Provider type and the ID of the associated Provider for this Provision (use `oneprovider list` to find the appropriate ID). This initiates an automated process in which OneForm prompts for all required input parameters then starts the deployment:
+
+```bash
+oneprovision create aws --provider-id 1
+```
+```default
+There are some parameters that require user input.
+  * (cidr_block) CIDR block for the VPC [type: string, default: 10.0.0.0/16]
+    > 10.0.0.0/16
+  * (oneform_hosts) Number of instances to create [type: number, default: 1]
+    > 1
+  * (instance_type) Instance type [type: list: c5.metal, m5.large]
+    > 0
+  * (instance_os_name) OS [type: list: ubuntu_2204, ubuntu_2404]
+    0: ubuntu_2204
+    1: ubuntu_2404
+
+    Press enter for default (ubuntu_2204). Please type the selection number: 0
+  * (instance_disk_size) Disk size in GB [type: number, min: 32, max: 1024]
+    > 128
+  * (instance_public_ips) Number of public IPs [type: number, min: 0, max: 5]
+    > 1
+
+ID: 1
+```
+
+After you have created the Provision, list all the existing Provisions using the `oneprovision list` command:
+
+```bash
+oneprovision list
+```
+```default
+ID USER     GROUP    NAME                  STATE            REGTIME
+1  oneadmin oneadmin AWS SSH Cluster       RUNNING          06/05 10:52:29
+```
+
+To inspect the details of a specific Provision, run the `oneprovision show <ID>` command. The output displays information about the generated OpenNebula objects such as hosts, datastores, and networks:
+
+```bash
+oneprovision show 1
+```
+```default
+PROVISION 1 INFORMATION
+ID                  : 1
+NAME                : AWS SSH Cluster
+DESCRIPTION         : It deploys a SSH cluster on AWS
+USER                : oneadmin
+GROUP               : oneadmin
+STATE               : RUNNING
+PROVIDER ID         : 1
+REGISTRATION TIME   : 06/05 10:52:29
+
+PERMISSIONS
+OWNER               : um-
+GROUP               : ---
+OTHER               : ---
+
+PROVISION VALUES
+cidr_block          : 10.0.0.0/16
+oneform_hosts       : 1
+instance_disk_size  : 128
+instance_os_name    : ubuntu_2204
+instance_public_ips : 0
+instance_type       : c5.metal
+
+OPENNEBULA RESOURCES
+CLUSTER
+ID                  : 2
+NAME                : AWS SSH Cluster
+
+HOSTS
+ID   NAME            RESOURCE_ID
+3    3.74.216.118    i-006a01c592f849031
+
+NETWORKS
+ID   TYPE            NAME
+6    vxlan           private_aws_network
+7    elastic         public_aws_network
+
+DATASTORES
+ID   TYPE            NAME
+101  system_ds       aws_system_ds
+102  image_ds        aws_image_ds
+```
+
+#### API
+
+```bash
+curl -X POST "https://oneform.example.server/api/v1/provisions" \
+  -u "username:password" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "driver": "aws",
+    "deployment_type": "ssh_cluster",
+    "provider_id": 1,
+    "user_inputs_values": {
+      "cidr_block": "10.0.0.0/16"
+      "oneform_hosts": 1,
+      "instance_disk_size": 128,
+      "instance_os_name": "ubuntu_2204",
+      "instance_public_ips": 0,
+      "instance_type": "c5.metal"
+    },
+    "name": "AWS Cluster",
+    "description": "Provision in AWS"
+  }'
+```
+<br>
+
+For further details about the API, see the [OneForm API Reference](https://docs.opennebula.io/devel/product/integration_references/system_interfaces/oneform_api/).
+
+Now that you have created an AWS Cluster, learn how to [Manage your Provisioned Clusters](https://docs.opennebula.io/devel/product/cluster_provisioning/cluster_operations/provision_operations/).
