@@ -18,3 +18,4 @@ Use OneForm to automatically provision Clusters within cloud or bare-metal servi
 
 - [[Amazon Web Services Cluster]]
 - [[Scaleway Cluster]]
+- [[i3Dnet Cluster]]
