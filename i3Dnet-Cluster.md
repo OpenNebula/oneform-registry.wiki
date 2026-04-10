@@ -12,7 +12,7 @@ The network model is implemented in the following way:
 * **Private Networking**: Uses BGP-EVPN and VXLAN.
 
 <p align="center" width="100%">
-<img width="60%" alt="image" src="![alt](url)" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/530dd898-0ff6-4699-8e89-b855b25afa5d" />
 </p>
 
 ## OpenNebula Resources
@@ -21,7 +21,7 @@ The following resources, which are associated with each i3Dnet Edge Cluster, are
 
 1. **Cluster**: Contains all other resources
 2. **Hosts**: For each i3Dnet FlexMetal instance
-3. **Datastores**: Image and system datastores with SSH transfer manager using first instance as a replica
+3. **Datastores**: Image and system datastores with SSH transfer manager.
 5. **Private Virtual Network**: For private networking within VMs
 
 ## Creating an i3Dnet Provision
