@@ -10,6 +10,7 @@ Create OneForm Providers in OpenNebula to streamline the handling of your creden
 
 - [[Amazon Web Services Provider]]
 - [[Scaleway Provider]]
+- [[i3Dnet Provider]]
 
 ## Cluster Provisioning
 
