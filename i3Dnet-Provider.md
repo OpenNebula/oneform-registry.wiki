@@ -23,23 +23,23 @@ The procedure below describes how to create an i3Dnet Provider in your OpenNebul
 
 **Step 1**. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
 
-<img width="60%" alt="image" src="" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/2674a122-c7de-4b0e-a6cb-d4c5cebf9594" />
 
 **Step 2**. Click **Create**:
 
-<img width="60%" alt="image" src="" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/f1606ff3-f984-40aa-a57a-b7a6f340cf82" />
 
 **Step 3**. Select the i3Dnet OneForm driver and click **Next**:
 
-<img width="60%" alt="image" src="" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/7036d523-214c-4130-8d44-82f76ad1bfb0" />
 
 **Step 4**. In the **General** page a name for the Provider, and then click **Next**:
 
-<img width="60%" alt="image" src="" />
+<img width="60%" alt="select the i3dnet driver" src="https://github.com/user-attachments/assets/90e76778-b6b2-4526-8819-f89937924527" />
 
 **Step 5**. In the **Connection Values** page enter the **i3Dnet API Key**, then click **Finish**:
 
-<img width="60%" alt="image" src="" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/a5fcd772-d1ab-49e8-84fc-869d5bdc5894" />
 
 **Step 6**. Finally, in the **Providers** page your i3Dnet Provider will now be visible:
 
