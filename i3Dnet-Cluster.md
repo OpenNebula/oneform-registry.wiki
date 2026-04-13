@@ -76,7 +76,7 @@ The following processes demonstrate how to create an i3Dnet Provision in your Op
 
 **Step 9.** After reaching the RUNNING state, a full cloud Cluster is available, ready to operate:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/7c94a40c-73e6-46b3-9283-58a8f9a0a7ea" />
 
 Now that you have created an i3Dnet Cluster, learn how to [Manage your Provisioned Clusters](https://docs.opennebula.io/devel/product/cluster_provisioning/cluster_operations/provision_operations/).
 
@@ -99,7 +99,7 @@ There are some parameters that require user input.
     0: ubuntu-2404-lts
 
     Press enter for default (ubuntu-2404-lts). Please type the selection number: 0
-  * (oneform_tags) value of the tags to assign to the instance [type: map(string)]
+  * (oneform_tags) Value of the tags to assign to the instance [type: map(string)]
     Press enter for default ({}). Enter KEY=VALUE pairs separated by commas: ENV=DEV,COMPANY=ACME
 
 ID: 1
