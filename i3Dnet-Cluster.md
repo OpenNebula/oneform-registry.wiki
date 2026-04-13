@@ -42,37 +42,37 @@ The following processes demonstrate how to create an i3Dnet Provision in your Op
 
 **Step 1.** Navigate to **Infrastructure -> Clusters** in the Sunstone sidebar:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/0f74be6d-0ac3-4b11-b272-cf04c1259435" />
 
 **Step 2.** Click **Create** and select the **Install a new Cloud Cluster**:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f457847c-099d-4a31-980a-d3c4815215b3" />
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/9f74fa57-ae7c-4a29-805d-4e7be11e3209" />
 
 **Step 3.** Select your preferred i3Dnet Provider and click **Next**:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/d0f81a70-7a97-43c5-bd78-c8dc60cc2a5e" />
 
 **Step 4.** Enter a name for the Cluster in the **General** page and click **Next**:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/b116e483-a790-47e6-b803-4c3fa91c1347" />
 
 **Step 5.** Select the type of deployment and click **Next**:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f060c16f-eef5-4285-b37e-eea6829ffd2d" />
 
 **Step 6.** Fill the **User Inputs** section to configure the Cluster and click **Next**:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/b7a0c3d9-d5ca-4779-8f0c-b234c195fce8" />
 
 **Step 7.** Optionally you can add tags to help identify your Cluster in OpenNebula and i3Dnet. Click **Finish** to start the Cluster deployment:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f1629395-b5ad-4ee2-b885-2f5ddddf3c95" />
 
 **Step 8.** You can observe the logs and the status of the Cluster deployment in the **Cluster Logs** view:
 
-<img width="80%" alt="image" src="" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/695a2df1-ace5-4d87-9a34-2c3bfee3146d" />
 
 **Step 9.** After reaching the RUNNING state, a full cloud Cluster is available, ready to operate:
 
