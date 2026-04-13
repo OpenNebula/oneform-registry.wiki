@@ -61,7 +61,6 @@ The following processes demonstrate how to create an AWS Provision in your OpenN
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/3ba8344b-bbb6-4afb-80e6-20f3a61a6f5d" />
 
-
 **Step 4.** Enter a name for the Cluster in the **General** page and click **Next**:
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/b116e483-a790-47e6-b803-4c3fa91c1347" />
