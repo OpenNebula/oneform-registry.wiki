@@ -6,6 +6,7 @@ To use the drivers to create Providers in OpenNebula follow the instructions in 
 
 * [[Amazon Web Services|Amazon Web Services Provider]]
 * [[Scaleway|Scaleway Provider]]
+* [[i3Dnet|I3Dnet Provider]]
 
 ## Using the Drivers
 
