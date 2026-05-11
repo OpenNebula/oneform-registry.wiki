@@ -2,15 +2,9 @@ Here you will find Provider drivers for provisioning OpenNebula Clusters across 
 
 These Provider drivers define the logic for interacting with 3rd-party cloud and bare-metal service end-points such as AWS, Equinix and Scaleway, abstracting the interaction with IaaS APIs to facilitate straighforward, automated provisioning of cloud Clusters with OneForm.  
 
-To use the drivers to create Providers in OpenNebula follow the instructions in the following guides for your chosen cloud or bare-metal service provider:
-
-* [[Amazon Web Services|Amazon Web Services Provider]]
-* [[Scaleway|Scaleway Provider]]
-* [[i3Dnet|I3Dnet Provider]]
-
 ## Using the Drivers
 
-To use the Provider drivers in an OpenNebula deployment you need to download the oneform-registry repository onto the server serving as the OpenNebula Front-end:
+To use the Provider drivers in an OpenNebula deployment you need to download the oneform-registry repository onto the server hosting the OpenNebula Front-end:
 
 1. As the oneadmin user, clone the oneform-registry repository into the OneForm external drivers directory:
 
@@ -24,7 +18,13 @@ git -C /var/lib/one/oneform/drivers clone https://github.com/OpenNebula/oneform-
 oneform sync
 ```
 
-After synchronization, OneForm will automatically detect the new providers and add them to the available driver catalog. You can check that running the oneform list command.
+After synchronization, OneForm will automatically detect the new Provider drivers and add them to the available driver catalog. You can check that running the `oneform list` command.
+
+After you have installed the driver for your preferred cloud provider, follow the instructions in the following guides to create a Provider for the relevant IaaS service:
+
+* [[Amazon Web Services|Amazon Web Services Provider]]
+* [[Scaleway|Scaleway Provider]]
+* [[i3Dnet|I3Dnet Provider]]
 
 ## Developing or Customizing Drivers
 
