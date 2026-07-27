@@ -26,9 +26,7 @@ There are three methods to create an AWS Provider:
 The procedure below describes how to create an AWS Provider in your OpenNebula database and make it available for future provisioning operations in the Sunstone UI.
 
 **Step 1**. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
-<a href="https://github.com/user-attachments/assets/2674a122-c7de-4b0e-a6cb-d4c5cebf9594"  target="_blank">
-<img width="60%" alt="image" alt="sunstone_navigation" src="https://github.com/user-attachments/assets/40870858-a98a-4e78-ae35-78c9fa320ac2" />
-</a>
+[<img width="60%" alt="image" src="https://github.com/user-attachments/assets/8706b6be-76a4-48eb-b616-5abe258e4a53" />](https://github.com/user-attachments/assets/2674a122-c7de-4b0e-a6cb-d4c5cebf9594)
 
 
 **Step 2**. Click **Create**:
