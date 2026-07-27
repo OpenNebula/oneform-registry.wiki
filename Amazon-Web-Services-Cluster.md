@@ -18,7 +18,7 @@ The network model is implemented in the following way:
 * **Private Networking**: Uses BGP-EVPN and VXLAN.
 
 <p align="center" width="100%">
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/112b4251-c445-4356-a94c-06c269b75833" />
+<a href="images/oneprovision/aws/aws_deployment.svg"><img width="60%" alt="aws_deployment" src="images/oneprovision/aws/aws_deployment.svg" /></a>
 </p>
 
 ## OpenNebula Resources
@@ -49,42 +49,42 @@ The following processes demonstrate how to create an AWS Provision in your OpenN
 
 **Step 1.** Navigate to **Infrastructure -> Clusters** in the Sunstone sidebar:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/0f74be6d-0ac3-4b11-b272-cf04c1259435" />
+[<img width="80%" alt="sunstone_navigation" src="images/oneprovision/common/light/sunstone_navigation.png" />](images/oneprovision/common/light/sunstone_navigation.png)
 
 **Step 2.** Click **Create** and select the **Install a new Cloud Cluster**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f457847c-099d-4a31-980a-d3c4815215b3" />
+[<img width="80%" alt="create_cluster_button" src="images/oneprovision/common/light/create_cluster_button.png" />](images/oneprovision/common/light/create_cluster_button.png)
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/9f74fa57-ae7c-4a29-805d-4e7be11e3209" />
+[<img width="80%" alt="cloud_cluster_button" src="images/oneprovision/common/light/cloud_cluster_button.png" />](images/oneprovision/common/light/cloud_cluster_button.png)
 
 **Step 3.** Select your preferred AWS Provider and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/3ba8344b-bbb6-4afb-80e6-20f3a61a6f5d" />
+[<img width="80%" alt="aws_provider" src="images/oneprovision/aws/light/aws_provider.png" />](images/oneprovision/aws/light/aws_provider.png)
 
 **Step 4.** Enter a name for the Cluster in the **General** page and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/b116e483-a790-47e6-b803-4c3fa91c1347" />
+[<img width="80%" alt="general_step" src="images/oneprovision/common/light/general_step.png" />](images/oneprovision/common/light/general_step.png)
 
 **Step 5.** Select the type of deployment and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/17204ff6-2859-4324-978e-c187b3faecc1" />
+[<img width="80%" alt="deployment_types_step" src="images/oneprovision/aws/light/deployment_types_step.png" />](images/oneprovision/aws/light/deployment_types_step.png)
 
 
 **Step 6.** Fill the **User Inputs** section to configure the Cluster and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/26dbb740-ae82-4de3-ace1-b479efd68dd2" />
+[<img width="80%" alt="user_inputs_step" src="images/oneprovision/aws/light/user_inputs_step.png" />](images/oneprovision/aws/light/user_inputs_step.png)
 
 **Step 7.** Optionally you can add tags to help identify your Cluster in OpenNebula and AWS. Click **Finish** to start the Cluster deployment:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f1629395-b5ad-4ee2-b885-2f5ddddf3c95" />
+[<img width="80%" alt="tags_step" src="images/oneprovision/common/light/tags_step.png" />](images/oneprovision/common/light/tags_step.png)
 
 **Step 8.** You can observe the logs and the status of the Cluster deployment in the **Cluster Logs** view:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/e5462ec2-2191-426a-8e7f-308eb983ddea" />
+[<img width="80%" alt="aws_cluster_logs" src="images/oneprovision/aws/light/aws_cluster_logs.png" />](images/oneprovision/aws/light/aws_cluster_logs.png)
 
 **Step 9.** After reaching the RUNNING state, a full cloud Cluster is available, ready to operate:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/1802578b-ed3e-45ea-b8e9-0e81066cb1c1" />
+[<img width="80%" alt="aws_cluster" src="images/oneprovision/aws/light/aws_cluster.png" />](images/oneprovision/aws/light/aws_cluster.png)
 
 Now that you have created an AWS Cluster, learn how to [Manage your Provisioned Clusters](https://docs.opennebula.io/devel/product/cluster_provisioning/cluster_operations/provision_operations/).
 

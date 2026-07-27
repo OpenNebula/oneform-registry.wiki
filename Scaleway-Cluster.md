@@ -15,7 +15,7 @@ The network model is implemented in the following way:
 * **Private Networking**: uses BGP-EVPN and VXLAN.
 
 <p align="center" width="100%">
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/d81afd8b-b7c9-4f0a-a3e5-761e379e284e" />
+<a href="images/oneprovision/scaleway/scaleway_deployment.svg"><img width="60%" alt="scaleway_deployment" src="images/oneprovision/scaleway/scaleway_deployment.svg" /></a>
 </p>
 
 ## OpenNebula Resources
@@ -46,41 +46,41 @@ The following processes demonstrate how to create a Scaleway Provision in your O
 
 **Step 1.** Navigate to **Infrastructure -> Clusters** in the Sunstone sidebar:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/0f74be6d-0ac3-4b11-b272-cf04c1259435" />
+[<img width="80%" alt="sunstone_navigation" src="images/oneprovision/common/light/sunstone_navigation.png" />](images/oneprovision/common/light/sunstone_navigation.png)
 
 **Step 2.** Click **Create** and select **Install a new Cloud Cluster**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f457847c-099d-4a31-980a-d3c4815215b3" />
+[<img width="80%" alt="create_cluster_button" src="images/oneprovision/common/light/create_cluster_button.png" />](images/oneprovision/common/light/create_cluster_button.png)
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/9f74fa57-ae7c-4a29-805d-4e7be11e3209" />
+[<img width="80%" alt="cloud_cluster_button" src="images/oneprovision/common/light/cloud_cluster_button.png" />](images/oneprovision/common/light/cloud_cluster_button.png)
 
 **Step 3.** Select your preferred Scaleway Provider and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/1aea159a-d8ed-4aca-88b9-7c9cf9d65966" />
+[<img width="80%" alt="scaleway_provider" src="images/oneprovision/scaleway/light/scaleway_provider.png" />](images/oneprovision/scaleway/light/scaleway_provider.png)
 
 **Step 4.** Enter a name for the Cluster in the **General** page and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/b116e483-a790-47e6-b803-4c3fa91c1347" />
+[<img width="80%" alt="general_step" src="images/oneprovision/common/light/general_step.png" />](images/oneprovision/common/light/general_step.png)
 
 **Step 5.** Select the type of deployment and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/171c4c8d-6e22-4cab-b31d-5c5665a70fd6" />
+[<img width="80%" alt="deployment_types_step" src="images/oneprovision/scaleway/light/deployment_types_step.png" />](images/oneprovision/scaleway/light/deployment_types_step.png)
 
 **Step 6.** Fill the **User Inputs** section to configure the Cluster and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/8eea0455-86b2-4d7a-8c29-f2dd823b1405" />
+[<img width="80%" alt="user_inputs_step" src="images/oneprovision/scaleway/light/user_inputs_step.png" />](images/oneprovision/scaleway/light/user_inputs_step.png)
 
 **Step 7.** Optionally you can add tags to help identify your Cluster in OpenNebula and Scaleway. Click **Finish** to start the Cluster deployment:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/1be7be18-3f5c-4500-9371-58d8f832f1f3" />
+[<img width="80%" alt="tags_step" src="images/oneprovision/common/light/tags_step.png" />](images/oneprovision/common/light/tags_step.png)
 
 **Step 8.** You can observe the logs and the status of the Cluster deployment in the **Cluster Logs** view:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/b15b5845-af71-4958-ae60-772d1b78479e" />
+[<img width="80%" alt="scaleway_cluster_logs" src="images/oneprovision/scaleway/light/scaleway_cluster_logs.png" />](images/oneprovision/scaleway/light/scaleway_cluster_logs.png)
 
 **Step 9.** After reaching the RUNNING state, a full cloud Cluster is available, ready to operate:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/6902bc5b-ca16-4767-a998-f93112bde748" />
+[<img width="80%" alt="scaleway_cluster" src="images/oneprovision/scaleway/light/scaleway_cluster.png" />](images/oneprovision/scaleway/light/scaleway_cluster.png)
 
 Now that you have created a Scaleway Cluster, learn how to [Manage your Provisioned Clusters](https://docs.opennebula.io/devel/product/cluster_provisioning/cluster_operations/provision_operations/).
 

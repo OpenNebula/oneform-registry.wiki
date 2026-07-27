@@ -12,7 +12,7 @@ The network model is implemented in the following way:
 * **Private Networking**: Uses BGP-EVPN and VXLAN.
 
 <p align="center" width="100%">
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/530dd898-0ff6-4699-8e89-b855b25afa5d" />
+<a href="images/oneprovision/i3dnet/i3dnet_deployment.png"><img width="60%" alt="i3dnet_deployment" src="images/oneprovision/i3dnet/i3dnet_deployment.png" /></a>
 </p>
 
 ## OpenNebula Resources
@@ -42,41 +42,41 @@ The following processes demonstrate how to create an i3Dnet Provision in your Op
 
 **Step 1.** Navigate to **Infrastructure -> Clusters** in the Sunstone sidebar:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/0f74be6d-0ac3-4b11-b272-cf04c1259435" />
+[<img width="80%" alt="sunstone_navigation" src="images/oneprovision/common/light/sunstone_navigation.png" />](images/oneprovision/common/light/sunstone_navigation.png)
 
 **Step 2.** Click **Create** and select the **Install a new Cloud Cluster**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f457847c-099d-4a31-980a-d3c4815215b3" />
+[<img width="80%" alt="create_cluster_button" src="images/oneprovision/common/light/create_cluster_button.png" />](images/oneprovision/common/light/create_cluster_button.png)
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/9f74fa57-ae7c-4a29-805d-4e7be11e3209" />
+[<img width="80%" alt="cloud_cluster_button" src="images/oneprovision/common/light/cloud_cluster_button.png" />](images/oneprovision/common/light/cloud_cluster_button.png)
 
 **Step 3.** Select your preferred i3Dnet Provider and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/d0f81a70-7a97-43c5-bd78-c8dc60cc2a5e" />
+[<img width="80%" alt="i3dnet_provider" src="images/oneprovision/i3dnet/light/i3dnet_provider.png" />](images/oneprovision/i3dnet/light/i3dnet_provider.png)
 
 **Step 4.** Enter a name for the Cluster in the **General** page and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/b116e483-a790-47e6-b803-4c3fa91c1347" />
+[<img width="80%" alt="general_step" src="images/oneprovision/common/light/general_step.png" />](images/oneprovision/common/light/general_step.png)
 
 **Step 5.** Select the type of deployment and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f060c16f-eef5-4285-b37e-eea6829ffd2d" />
+[<img width="80%" alt="deployment_types_step" src="images/oneprovision/i3dnet/light/deployment_types_step.png" />](images/oneprovision/i3dnet/light/deployment_types_step.png)
 
 **Step 6.** Fill the **User Inputs** section to configure the Cluster and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/b7a0c3d9-d5ca-4779-8f0c-b234c195fce8" />
+[<img width="80%" alt="user_inputs_step" src="images/oneprovision/i3dnet/light/user_inputs_step.png" />](images/oneprovision/i3dnet/light/user_inputs_step.png)
 
 **Step 7.** Optionally you can add tags to help identify your Cluster in OpenNebula and i3Dnet. Click **Finish** to start the Cluster deployment:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f1629395-b5ad-4ee2-b885-2f5ddddf3c95" />
+[<img width="80%" alt="tags_step" src="images/oneprovision/common/light/tags_step.png" />](images/oneprovision/common/light/tags_step.png)
 
 **Step 8.** You can observe the logs and the status of the Cluster deployment in the **Cluster Logs** view:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/695a2df1-ace5-4d87-9a34-2c3bfee3146d" />
+[<img width="80%" alt="i3dnet_cluster_logs" src="images/oneprovision/i3dnet/light/i3dnet_cluster_logs.png" />](images/oneprovision/i3dnet/light/i3dnet_cluster_logs.png)
 
 **Step 9.** After reaching the RUNNING state, a full cloud Cluster is available, ready to operate:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/7c94a40c-73e6-46b3-9283-58a8f9a0a7ea" />
+[<img width="80%" alt="i3dnet_cluster" src="images/oneprovision/i3dnet/light/i3dnet_cluster.png" />](images/oneprovision/i3dnet/light/i3dnet_cluster.png)
 
 Now that you have created an i3Dnet Cluster, learn how to [Manage your Provisioned Clusters](https://docs.opennebula.io/devel/product/cluster_provisioning/cluster_operations/provision_operations/).
 
