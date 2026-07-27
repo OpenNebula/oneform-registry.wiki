@@ -26,27 +26,27 @@ There are three methods to create an AWS Provider:
 The procedure below describes how to create an AWS Provider in your OpenNebula database and make it available for future provisioning operations in the Sunstone UI.
 
 **Step 1**. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
-[<img width="60%" alt="image" src="images/oneprovider/" />]()
+[<img width="60%" alt="create_provider_button" src="images/oneprovider/common/light/sunstone_navigation.png" />](images/oneprovider/common/light/sunstone_navigation.png)
 
 **Step 2**. Click **Create**:
 
-[<img width="60%" alt="create_provider_button" src="images/oneprovider/common/light/sunstone_navigation.png" />](images/oneprovider/common/light/sunstone_navigation.png)
+[<img width="60%" alt="create_provider_button" src="images/oneprovider/common/light/create_provider_button.png" />](images/oneprovider/common/light/create_provider_button.png)
 
 **Step 3**. Select the AWS OneForm driver and click **Next**:
 
-[<img width="60%" alt="aws_driver" src="https://github.com/user-attachments/assets/dc0ff8c3-94d0-4b25-ae87-c24a6b6310c5" />](https://github.com/user-attachments/assets/dc0ff8c3-94d0-4b25-ae87-c24a6b6310c5)
+[<img width="60%" alt="aws_driver" src="images/oneprovider/aws/light/aws_driver.png" />](images/oneprovider/aws/light/aws_driver.png)
 
 **Step 4**. In the **General** page a name for the Provider, and then click **Next**:
 
-[<img width="60%" alt="general_step" src="https://github.com/user-attachments/assets/4b1dba6f-1d8c-4605-8c47-9b496bcb4ff9" />](https://github.com/user-attachments/assets/4b1dba6f-1d8c-4605-8c47-9b496bcb4ff9)
+[<img width="60%" alt="general_step" src="images/oneprovider/common/light/general_step.png" />](images/oneprovider/common/light/general_step.png)
 
 **Step 5**. In the **Connection Values** page enter the **Access Key** and **Secret Key**, then click **Finish**:
 
-[<img width="60%" alt="aws_connection_values" src="https://github.com/user-attachments/assets/e7f877b1-c6b8-4902-b5f6-716168abf104" />](https://github.com/user-attachments/assets/e7f877b1-c6b8-4902-b5f6-716168abf104)
+[<img width="60%" alt="aws_connection_values" src="images/oneprovider/aws/light/aws_connection_values.png" />](images/oneprovider/aws/light/aws_connection_values.png)
 
 **Step 6**. Finally, in the **Providers** page your AWS Provider will now be visible:
 
-[<img width="60%" alt="aws_provider" src="https://github.com/user-attachments/assets/eeae3ffb-a17b-4eac-ad3d-795a75aff46b" />](https://github.com/user-attachments/assets/eeae3ffb-a17b-4eac-ad3d-795a75aff46b)
+[<img width="60%" alt="aws_provider" src="images/oneprovider/aws/light/aws_provider.png" />](images/oneprovider/aws/light/aws_provider.png)
 
 Now that you have created your AWS Provider, refer to the next guide to [Provision an AWS Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Amazon-Web-Services-Cluster).
 
