@@ -26,27 +26,27 @@ The procedure below describes how to create a Scaleway Provider in your OpenNebu
 
 **Step 1**. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/2674a122-c7de-4b0e-a6cb-d4c5cebf9594" />
+[<img width="60%" alt="sunstone_navigation" src="images/oneprovider/common/light/sunstone_navigation.png" />](images/oneprovider/common/light/sunstone_navigation.png)
 
 **Step 2**. Click **Create**:
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/f1606ff3-f984-40aa-a57a-b7a6f340cf82" />
+[<img width="60%" alt="create_provider_button" src="images/oneprovider/common/light/create_provider_button.png" />](images/oneprovider/common/light/create_provider_button.png)
 
 **Step 3**. Select the Scaleway OneForm driver and click **Next**:
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/44b772ef-4a5e-44da-82e2-54f14b7c2d0e" />
+[<img width="60%" alt="scaleway_driver" src="images/oneprovider/scaleway/light/scaleway_driver.png" />](images/oneprovider/scaleway/light/scaleway_driver.png)
 
 **Step 4**. In the **General** page a name for the Provider, and then click **Next**:
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/90e76778-b6b2-4526-8819-f89937924527" />
+[<img width="60%" alt="general_step" src="images/oneprovider/common/light/general_step.png" />](images/oneprovider/common/light/general_step.png)
 
 **Step 5**. In the **Connection Values** page, enter the **Access Key**, **Secret Key** and **Project ID** and click **Finish**:
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/71b2b4e1-4ebe-4e0a-ad03-fe8d80fb3e70" />
+[<img width="60%" alt="scaleway_connection_values" src="images/oneprovider/scaleway/light/scaleway_connection_values.png" />](images/oneprovider/scaleway/light/scaleway_connection_values.png)
 
 **Step 6**. Finally, in the **Providers** page your Scaleway Provider will now be visible:
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/c06705e7-3360-4c35-96d8-ec67b136c92b" />
+[<img width="60%" alt="scaleway_provider" src="images/oneprovider/scaleway/light/scaleway_provider.png" />](images/oneprovider/scaleway/light/scaleway_provider.png)
 
 Now that you have created your Scaleway Provider, refer to the next guide to [Provision a Scaleway Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Scaleway-Cluster).
 

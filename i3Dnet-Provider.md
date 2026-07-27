@@ -23,27 +23,27 @@ The procedure below describes how to create an i3Dnet Provider in your OpenNebul
 
 **Step 1**. Navigate to **Infrastructure -> Providers** in the Sunstone sidebar:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/2674a122-c7de-4b0e-a6cb-d4c5cebf9594" />
+[<img width="60%" alt="sunstone_navigation" src="images/oneprovider/common/light/sunstone_navigation.png" />](images/oneprovider/common/light/sunstone_navigation.png)
 
 **Step 2**. Click **Create**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f1606ff3-f984-40aa-a57a-b7a6f340cf82" />
+[<img width="60%" alt="create_provider_button" src="images/oneprovider/common/light/create_provider_button.png" />](images/oneprovider/common/light/create_provider_button.png)
 
 **Step 3**. Select the i3Dnet OneForm driver and click **Next**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/7036d523-214c-4130-8d44-82f76ad1bfb0" />
+[<img width="60%" alt="i3dnet_driver" src="images/oneprovider/i3dnet/light/i3dnet_driver.png" />](images/oneprovider/i3dnet/light/i3dnet_driver.png)
 
 **Step 4**. In the **General** page a name for the Provider, and then click **Next**:
 
-<img width="80%" alt="select the i3dnet driver" src="https://github.com/user-attachments/assets/90e76778-b6b2-4526-8819-f89937924527" />
+[<img width="60%" alt="general_step" src="images/oneprovider/common/light/general_step.png" />](images/oneprovider/common/light/general_step.png)
 
 **Step 5**. In the **Connection Values** page enter the **i3Dnet API Key**, then click **Finish**:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/a5fcd772-d1ab-49e8-84fc-869d5bdc5894" />
+[<img width="60%" alt="i3dnet_connection_values" src="images/oneprovider/i3dnet/light/i3dnet_connection_values.png" />](images/oneprovider/i3dnet/light/i3dnet_connection_values.png)
 
 **Step 6**. Finally, in the **Providers** page your i3Dnet Provider will now be visible:
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/24646616-9cbf-4d9c-ad50-12f621bb9f7e" />
+[<img width="60%" alt="i3dnet_provider" src="images/oneprovider/i3dnet/light/i3dnet_provider.png" />](images/oneprovider/i3dnet/light/i3dnet_provider.png)
 
 Now that you have created your i3Dnet Provider, refer to the next guide to [Provision an i3Dnet Edge Cluster](https://github.com/OpenNebula/oneform-registry/wiki/i3Dnet-Cluster).
 
