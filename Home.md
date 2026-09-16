@@ -13,6 +13,7 @@ Providers are OpenNebula entities that help you handle account credentials or ke
 * [Amazon Web Services Provider](https://github.com/OpenNebula/oneform-registry/wiki/Amazon-Web-Services-Provider)
 * [Scaleway Provider](https://github.com/OpenNebula/oneform-registry/wiki/Scaleway-Provider)
 * [i3Dnet Provider](https://github.com/OpenNebula/oneform-registry/wiki/i3Dnet-Provider)
+* [Arsys Provider](https://github.com/OpenNebula/oneform-registry/wiki/Arsys-Provider)
 
 After defining a Provider for your chosen cloud service, you can move on to [Provisioning Clusters](#provisioning-clusters) below.
 
@@ -23,5 +24,4 @@ OneForm uses Providers to communicate with 3rd-party IaaS APIs and provision Clu
 * [Amazon Web Services Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Amazon-Web-Services-Cluster)
 * [Scaleway Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Scaleway-Cluster)
 * [i3Dnet Cluster](https://github.com/OpenNebula/oneform-registry/wiki/i3Dnet-Cluster)
-
-
+* [Arsys Cluster](https://github.com/OpenNebula/oneform-registry/wiki/Arsys-Cluster)

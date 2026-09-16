@@ -11,6 +11,7 @@ Create OneForm Providers in OpenNebula to streamline the handling of your creden
 - [[Amazon Web Services Provider]]
 - [[Scaleway Provider]]
 - [[i3Dnet Provider]]
+- [[Arsys Provider]]
 
 ## Cluster Provisioning
 
@@ -19,3 +20,4 @@ Use OneForm to automatically provision Clusters within cloud or bare-metal servi
 - [[Amazon Web Services Cluster]]
 - [[Scaleway Cluster]]
 - [[i3Dnet Cluster]]
+- [[Arsys Cluster]]
